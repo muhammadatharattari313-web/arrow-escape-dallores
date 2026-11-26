@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Escape",
+  "description": "Arrow Escape – Neon Puzzle Adventure: 2D neon directional arrow escape puzzle game with 2000+ levels and a fantasy story adventure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
